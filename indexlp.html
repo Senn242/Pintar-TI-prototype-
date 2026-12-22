@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PINTAR-TI: peminjaman dan inventaris terpadu alat praktikum Teknologi Informasi, UIN Antasari Banjarmasin.">
+<title>PINTAR-TI — Peminjaman Alat Praktikum</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('tema')==='gelap'||(!localStorage.getItem('tema')&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.classList.add('gelap')}catch(e){}</script>
+<link rel="stylesheet" href="css/lp.css">
+</head>
+<body>
+<header class="hd"><div class="w">
+  <a class="brand" href="#beranda"><span class="logo" role="img" aria-label="Logo PINTAR-TI"></span>PINTAR-TI</a>
+  <div style="display:flex;align-items:center;gap:8px">
+    <button class="tg mn" id="mn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama"><ul>
+      <li><a href="#beranda">Beranda</a></li><li><a href="#fitur">Fitur</a></li><li><a href="#alur">Alur</a></li><li><a href="#peran">Peran</a></li><li><a href="#faq">FAQ</a></li>
+      <li><button class="tg" id="tema" aria-label="Ganti tema">🌙 Tema</button></li>
+      <li><a class="btn p" data-login href="index.html">Masuk</a></li>
+    </ul></nav>
+  </div>
+</div></header>
+
+<main>
+<section id="beranda"><div class="w hero">
+  <div>
+    <h1>Praktikum lebih siap, peminjaman lebih tertib.</h1>
+    <p class="sub">Peminjaman dan Inventaris Terpadu Alat Praktikum Teknologi Informasi. Ajukan peminjaman dan pantau status alat melalui satu layanan jurusan.</p>
+    <div class="act"><a class="btn p" data-login href="index.html">Masuk</a><a class="btn" href="#alur">Lihat alur</a></div>
+    <ul class="st"><li><strong>6</strong>peran pengguna</li><li><strong>4</strong>langkah pengajuan</li><li><strong>Sen–Jum</strong>hari pengambilan</li></ul>
+  </div>
+  <div class="him" role="img" aria-label="Ilustrasi PINTAR-TI"></div><!-- gambar: assets/hero.png -->
+</div></section>
+
+<section class="s" id="fitur"><div class="w">
+  <div class="head"><h2>Semua kebutuhan peminjaman di satu tempat</h2><p class="sub">Dari mengajukan sampai alat kembali, semuanya tercatat.</p></div>
+  <ul class="g c3" id="fitur-l"></ul>
+</div></section>
+
+<section class="s alt" id="alur"><div class="w">
+  <div class="head"><h2>Alur peminjaman</h2><p class="sub">Empat langkah dari memilih alat sampai mengembalikannya.</p></div>
+  <ol class="g c4" id="alur-l"></ol>
+</div></section>
+
+<section class="s" id="peran"><div class="w">
+  <div class="head"><h2>Untuk siapa PINTAR-TI?</h2><p class="sub">Setiap peran punya tampilan dan tugas masing-masing.</p></div>
+  <ul class="g c3" id="peran-l"></ul>
+</div></section>
+
+<section class="s alt" id="faq"><div class="w">
+  <div class="head"><h2>Pertanyaan yang sering diajukan</h2></div>
+  <div class="faq" id="faq-l"></div>
+</div></section>
+
+<section class="s"><div class="w"><div class="cta">
+  <h2>Siap meminjam alat praktikum?</h2>
+  <p class="sub">Masuk dengan akun yang dikelola Admin jurusan.</p>
+  <a class="btn p" data-login href="index.html">Masuk ke PINTAR-TI</a>
+  <p class="sub" style="font-size:14px">Belum memiliki akses? Hubungi Admin jurusan.</p>
+</div></div></section>
+</main>
+
+<footer><div class="w">
+  <div class="fc">
+    <div><h3>PINTAR-TI</h3><p>Peminjaman dan Inventaris Terpadu Alat Praktikum Teknologi Informasi.<br>Jurusan Teknologi Informasi, UIN Antasari Banjarmasin.</p></div>
+    <div><h3>Navigasi</h3><ul><li><a href="#fitur">Fitur</a></li><li><a href="#alur">Alur</a></li><li><a href="#peran">Peran</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h3>Bantuan</h3><ul><li>Belum punya akses?</li><li>Hubungi Admin jurusan.</li></ul></div>
+  </div>
+  <p class="cp">© 2026 PINTAR-TI. Kelompok 4 TI25A.</p>
+</div></footer>
+
+<script src="js/lp.js"></script>
+</body>
+</html>
