@@ -1,0 +1,12 @@
+.g-lab{grid-template-columns:100px 120px 138px 160px 100px 145px 140px 209px;gap:8px}
+.g-lab p,.g-lab div,.g-lab a{font-size:12px;line-height:16px}
+.g-lab .stk{display:flex;flex-direction:column}
+.g-lab .badge{font-size:12px}
+.g-linv{grid-template-columns:80px 1.3fr 1fr 1.3fr 60px 80px 80px 60px 100px 80px}
+.g-lrp{grid-template-columns:70px 130px 170px 160px 200px 220px 90px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tarea textarea{width:100%;min-height:80px;border:0;outline:0;resize:vertical;font:400 16px/24px 'Inter',sans-serif;background:transparent;color:var(--text)}
+.ctl.foto.err{border-color:var(--error)}
+.tab{display:inline-flex;align-items:center;justify-content:center;width:220px;border:0;border-bottom:2px solid transparent;background:transparent;border-radius:12px}
+.tab.on{background:transparent;border-bottom-color:var(--brand-strong)}
+a.card{text-decoration:none;color:inherit}

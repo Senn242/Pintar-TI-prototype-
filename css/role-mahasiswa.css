@@ -1,0 +1,26 @@
+/* Mahasiswa: grid tabel dan katalog */
+.g-mhs{grid-template-columns:170fr 260fr 210fr 210fr 150fr}
+.trow.g-mhs[data-href]{cursor:pointer}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cat-grid .card{gap:12px}
+.cat-grid .btn.off{opacity:.5;pointer-events:none}
+.ctl.dis{background:var(--st-kembali-bg)}
+.ctl.dis input{color:var(--text2)}
+.page-mhs-note{color:var(--text2)}
+
+/* Foto alat: kotak dengan tulisan cadangan di belakang gambar, tampil kalau file gambar belum ada */
+.foto{position:relative;display:flex;align-items:center;justify-content:center;background:#f4f1ed;border-radius:12px;overflow:hidden;color:var(--text2);font-size:12px;line-height:16px;text-align:center}
+.foto.sm{height:160px}
+.foto.lg{height:360px;border-radius:0}
+.foto span{padding:8px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#f4f1ed}
+.cat-grid .badge{min-height:40px;align-items:center}
+.cat-grid .card>.btn{margin-top:auto}
+
+/* Foto kecil alat yang ikut terbawa ke form, konfirmasi, dan detail Pengajuan */
+.thumb{display:inline-flex;width:56px;height:56px;border-radius:8px;overflow:hidden;background:#f4f1ed;border:1px solid var(--border);flex:0 0 auto}
+.thumb img{width:100%;height:100%;object-fit:contain}
+.thumb.empty{background:#f4f1ed}
+.thumb-slot{margin-top:28px}
+.alat-list{display:flex;flex-direction:column;gap:8px}
+.alat-item{display:flex;align-items:center;gap:12px}

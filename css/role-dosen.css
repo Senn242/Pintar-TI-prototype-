@@ -1,0 +1,5 @@
+.g-dsn{grid-template-columns:112px 136px 128px 144px 120px 96px 256px 120px}
+.g-dcat{grid-template-columns:112px 170px 150px 140px 130px 150px 268px}
+.ctl.dis{background:var(--st-kembali-bg)}
+.ctl.dis input{color:var(--text2)}
+.ctl input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;color:inherit}

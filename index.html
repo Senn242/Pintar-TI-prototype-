@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PINTAR-TI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/role-dosen.css">
+<link rel="stylesheet" href="css/role-laboran.css">
+<link rel="stylesheet" href="css/role-admin.css">
+<link rel="stylesheet" href="css/role-mahasiswa.css">
+</head>
+<body data-page="login">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12H19M13 6L19 12L13 18"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M12 3V5"/><path d="M6 11C6 9.4087 6.63214 7.88258 7.75736 6.75736C8.88258 5.63214 10.4087 5 12 5C13.5913 5 15.1174 5.63214 16.2426 6.75736C17.3679 7.88258 18 9.4087 18 11C18 14 18.5 16 20 18H4C5.5 16 6 14 6 11Z"/><path d="M10 21H14"/></symbol>
+  <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M2 12C2 12 6 5 12 5C18 5 22 12 22 12C22 12 18 19 12 19C6 19 2 12 2 12Z"/><path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z"/><path d="M4 4L20 20"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12C2 12 6 5 12 5C18 5 22 12 22 12C22 12 18 19 12 19C6 19 2 12 2 12Z"/><path d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M5 5H19C20.1046 5 21 5.89543 21 7V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V7C3 5.89543 3.89543 5 5 5Z"/><path d="M7 3V7M17 3V7M3 11H21"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9L12 15L18 9"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5L11 15.5L16 9"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7V12L15 14"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z"/><path d="M4 7.5L12 12L20 7.5M12 12V21"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11V16M12 8H12.01"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6L18 18M18 6L6 18"/></symbol>
+</svg>
+
+
+<header class="top center" id="hdr"></header>
+
+<main>
+  <section id="view"></section>
+<section class="login" id="s-login" style="background-image:url('assets/login-kampus.png')">
+  <div class="l-id">
+    <img class="lg" src="assets/logo-uin-antasari.png" alt="Logo UIN Antasari">
+    <div><p class="strong" style="font-size:16px;line-height:24px">UIN Antasari Banjarmasin</p><p class="sec">Jurusan Teknologi Informasi</p></div>
+  </div>
+  <div class="l-area">
+    <div class="l-intro">
+      <div class="mascot"><img src="assets/maskot.png" alt="Maskot PINTAR-TI"></div>
+      <span class="tag">Peminjaman alat praktikum</span>
+      <p class="big">Praktikum lebih siap,<br>peminjaman lebih tertib.</p>
+      <p style="width:600px">Peminjaman dan Inventaris Terpadu Alat Praktikum Teknologi Informasi.</p>
+      <p style="width:600px">Ajukan peminjaman dan pantau status alat<br>melalui satu layanan jurusan.</p>
+    </div>
+    <form class="l-form" id="f-login" novalidate>
+      <div style="display:flex;flex-direction:column;gap:8px"><p class="big">Masuk ke PINTAR-TI</p><p class="sec">Gunakan akun yang dikelola Admin.</p></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="field"><label for="em">Email</label><div class="ctl" id="c-em"><input id="em" type="email" placeholder="Masukkan email" autocomplete="username"></div><span class="help" id="h-em"></span></div>
+        <div class="field"><label for="pw">Sandi</label><div class="ctl" id="c-pw"><input id="pw" type="password" placeholder="Masukkan sandi" autocomplete="current-password"><button type="button" class="eye" id="eye" aria-label="Lihat atau sembunyikan sandi"><svg class="ico"><use href="#i-eye"/></svg></button></div><span class="help" id="h-pw"></span></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end"><button type="button" class="btn btn-ghost btn-lg" style="width:144px" data-pesan="lupa">Lupa sandi?</button></div>
+      <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Masuk</button>
+      <div class="help-box"><button type="button" data-pesan="admin">Belum memiliki akses?<br>Hubungi Admin jurusan.</button></div>
+    </form>
+  </div>
+  <div class="copy">© Kelompok 4. All Rights Reserved.</div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 PINTAR-TI. Jurusan Teknologi Informasi, UIN Antasari Banjarmasin.</p>
+  <p>Kelompok 4 TI25A</p>
+</footer>
+
+<div class="notice" id="notice" role="status"></div>
+
+<!-- ================= OVERLAY ================= -->
+<div class="ov" id="ov-logout" role="dialog" aria-modal="true" aria-labelledby="lg-t">
+  <div class="modal modal-sm">
+    <h2 class="h2" id="lg-t">Yakin ingin logout?</h2>
+    <p id="lg-m">Anda akan keluar dari akun.</p>
+    <div class="mact">
+      <button class="btn btn-out" data-close>Batal</button>
+      <a class="btn btn-primary" href="#login" id="do-logout">Logout</a>
+    </div>
+  </div>
+</div>
+
+<div class="ov" id="ov-profil" role="dialog" aria-modal="true" aria-labelledby="pf-t">
+  <div class="modal modal-profil" id="profil-box"></div>
+</div>
+
+<div class="ov" id="ov-pesan" role="dialog" aria-modal="true" aria-labelledby="ps-t">
+  <div class="modal modal-sm">
+    <h2 class="h2" id="ps-t"></h2>
+    <p id="ps-m"></p>
+    <div class="mact"><button class="btn btn-primary" style="width:100%" data-close>Mengerti</button></div>
+  </div>
+</div>
+
+<div class="ov" id="ov-dyn" role="dialog" aria-modal="true">
+  <div class="modal ov-dyn-host" id="dyn-box"></div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/roles/kajur.js"></script>
+<script src="js/roles/dosen.js"></script>
+<script src="js/roles/laboran.js"></script>
+<script src="js/roles/admin.js"></script>
+<script src="js/roles/mahasiswa.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
